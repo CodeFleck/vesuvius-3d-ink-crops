@@ -36,7 +36,7 @@ DINOVOL was trained by the organisers using scans that include judged scrolls, b
 
 The training scripts are available in `training/` if anyone wants to reproduce my results. I was able to recreate the exact training points from the public data and repeat the training in about 12 minutes on a single RTX 5080.
 
-The four evaluation scores differed from the original run by less than 0.004 (where 0.5 is chance and 1 is perfect). The resulting weights aren't identical because I didn't save the random seed from my first training run.
+The four evaluation scores differed from the original run by less than 0.004 (where 0.5 is chance and 1 is perfect). The resulting weights aren't identical because I didn't record the random starting values of that new last layer in my first training run.
 
 Training points: [points.npz](https://github.com/CodeFleck/vesuvius-3d-ink-crops/releases/download/v1.0/points.npz) (714 MB)
 
