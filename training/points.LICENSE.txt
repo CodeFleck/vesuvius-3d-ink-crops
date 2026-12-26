@@ -1,0 +1,15 @@
+points.npz - teaching points of the page-finder head
+
+Copyright (c) 2026 Daniel Fleck
+Licence: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+https://creativecommons.org/licenses/by-nc/4.0/
+Provided as is, without warranties; see section 5 of the licence.
+
+Made from: segment meshes and scan-to-scan transforms of PHerc0009B, PHerc0139, PHerc0500P2 and PHerc0814 in the Vesuvius Challenge
+open data bucket, s3://vesuvius-challenge-open-data/ (https://scrollprize.org/data), licensed CC BY-NC 4.0.
+Credit: Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone,
+Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker, W. Brent Seales.
+Vesuvius Challenge - CT Scans of Herculaneum Papyri. Vesuvius Challenge.
+
+Changes: mesh vertices were carried into the coarse scans, shifted along the sheet normal, thinned out and labelled. The file holds no
+scan voxels. The makers of the source data do not endorse this work.

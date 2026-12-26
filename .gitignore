@@ -1,0 +1,23 @@
+# model files that fetch_weights.py downloads
+weights/dinovol_8um_ps192_102126/
+weights/*.safetensors
+*.part
+# training points and scan cubes (points.npz is a separate download)
+points.npz
+training/data/
+training/out/
+# what the program and the tests write
+*.zarr/
+*.npy
+dense*.npz
+surfaces.npz
+tests/_tmp/
+__pycache__/
+*.pyc
+# local environments and editor files
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
